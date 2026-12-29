@@ -1,0 +1,212 @@
+{
+  "data_yaml": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29\\data.yaml",
+  "exists": true,
+  "errors": [],
+  "warnings": [],
+  "config": {
+    "train": "train/images",
+    "val": "valid/images",
+    "test": "test/images",
+    "nc": 10,
+    "names": [
+      "Hardhat",
+      "Mask",
+      "NO-Hardhat",
+      "NO-Mask",
+      "NO-Safety Vest",
+      "Person",
+      "Safety Cone",
+      "Safety Vest",
+      "machinery",
+      "vehicle"
+    ],
+    "roboflow": null,
+    "workspace": "roboflow-universe-projects",
+    "project": "construction-site-safety",
+    "version": 29,
+    "license": "CC BY 4.0",
+    "url": "https://universe.roboflow.com/roboflow-universe-projects/construction-site-safety/dataset/29"
+  },
+  "resolved_root": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29",
+  "class_names": [
+    "Hardhat",
+    "Mask",
+    "NO-Hardhat",
+    "NO-Mask",
+    "NO-Safety Vest",
+    "Person",
+    "Safety Cone",
+    "Safety Vest",
+    "machinery",
+    "vehicle"
+  ],
+  "nc": 10,
+  "train_path_resolves": true,
+  "train_images_dir": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29\\train\\images",
+  "train_labels_dir": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29\\train\\labels",
+  "val_path_resolves": true,
+  "val_images_dir": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29\\valid\\images",
+  "val_labels_dir": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29\\valid\\labels",
+  "test_path_resolves": true,
+  "test_images_dir": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29\\test\\images",
+  "test_labels_dir": "C:\\Users\\malle\\OneDrive\\Desktop\\PPE-Compliance-Detection\\datasets\\Construction-Site-Safety-v29\\test\\labels",
+  "cross_split_exact_duplicate_images": {},
+  "cross_split_source_base_leakage": {},
+  "boxes_per_class_per_split": {
+    "train": {
+      "5": 5732,
+      "3": 1918,
+      "2": 1362,
+      "9": 827,
+      "0": 1958,
+      "7": 1839,
+      "4": 2425,
+      "1": 963,
+      "8": 2964,
+      "6": 1914
+    },
+    "val": {
+      "0": 79,
+      "5": 166,
+      "4": 106,
+      "3": 74,
+      "7": 41,
+      "2": 69,
+      "1": 21,
+      "6": 44,
+      "8": 55,
+      "9": 42
+    },
+    "test": {
+      "0": 110,
+      "3": 79,
+      "4": 90,
+      "5": 174,
+      "6": 92,
+      "9": 41,
+      "2": 41,
+      "7": 61,
+      "8": 44,
+      "1": 28
+    }
+  },
+  "boxes_per_class_total": {
+    "0": 2147,
+    "1": 1012,
+    "2": 1472,
+    "3": 2071,
+    "4": 2621,
+    "5": 6072,
+    "6": 2050,
+    "7": 1941,
+    "8": 3063,
+    "9": 910
+  },
+  "class_imbalance_ratio_max_min": 6.6725,
+  "most_frequent_class": {
+    "id": 5,
+    "name": "Person",
+    "boxes": 6072
+  },
+  "least_frequent_class": {
+    "id": 9,
+    "name": "vehicle",
+    "boxes": 910
+  },
+  "split_summary": {
+    "train": {
+      "image_count": 1539,
+      "label_count": 1539,
+      "unmatched_images_count": 0,
+      "unmatched_labels_count": 0,
+      "empty_label_files": 5,
+      "bad_label_lines": 0,
+      "out_of_range_class_ids": 0,
+      "out_of_bounds_boxes": 0,
+      "zero_or_negative_boxes": 0,
+      "total_boxes": 21902,
+      "corrupt_images_count": 0,
+      "duplicate_hashes_within_split": 0,
+      "image_dimensions": {
+        "640x640": 1539
+      },
+      "image_formats": {
+        "JPEG": 1539
+      },
+      "pil_check_error": null,
+      "empty_label_examples": [
+        "class2_074_jpg.rf.1249777bf485cbf9dfb8e204f310cc0a.txt",
+        "image_321_jpg.rf.fe5b1c959588fed08131291b724ab2a9.txt",
+        "image_784_jpg.rf.465c3e8c1929381ad1c3639545f76416.txt",
+        "youtube-252_jpg.rf.9ffc6009bc454112af1f6f6f669d91fe.txt",
+        "youtube-534_jpg.rf.0f42ad694a686a299306f25ffe5fa32d.txt"
+      ]
+    },
+    "val": {
+      "image_count": 114,
+      "label_count": 114,
+      "unmatched_images_count": 0,
+      "unmatched_labels_count": 0,
+      "empty_label_files": 10,
+      "bad_label_lines": 0,
+      "out_of_range_class_ids": 0,
+      "out_of_bounds_boxes": 0,
+      "zero_or_negative_boxes": 0,
+      "total_boxes": 697,
+      "corrupt_images_count": 0,
+      "duplicate_hashes_within_split": 0,
+      "image_dimensions": {
+        "640x640": 114
+      },
+      "image_formats": {
+        "JPEG": 114
+      },
+      "pil_check_error": null,
+      "empty_label_examples": [
+        "airport_inside_0115_jpg.rf.8277ce4e71886a343bfdb10ce7fb6d4a.txt",
+        "casino_0448_jpg.rf.090df4137a5926092c541ee5c6918868.txt",
+        "hospital-corridor_jpg.rf.bbac7f39a08bac2b0363ee9682bd86b2.txt",
+        "shakespearebookshop_jpg.rf.9a14dbfdd07d9a0cc916cffef0194245.txt",
+        "youtube-232_jpg.rf.f92f310106a11e01495ce8bfae0f9b5a.txt",
+        "youtube-446_jpg.rf.b9d9b80538b79252761946ece0bc6317.txt",
+        "youtube-476_jpg.rf.3744f21a7b74ea642bbcbc8251659001.txt",
+        "youtube-51_jpg.rf.083f4487f9a468d9ff42aa13953f377a.txt",
+        "youtube-540_jpg.rf.b229e14d526db6e53965f59e6146cf15.txt",
+        "youtube-804_jpg.rf.c4250b3c54e1cca8d58622970882f60a.txt"
+      ]
+    },
+    "test": {
+      "image_count": 82,
+      "label_count": 82,
+      "unmatched_images_count": 0,
+      "unmatched_labels_count": 0,
+      "empty_label_files": 8,
+      "bad_label_lines": 0,
+      "out_of_range_class_ids": 0,
+      "out_of_bounds_boxes": 0,
+      "zero_or_negative_boxes": 0,
+      "total_boxes": 760,
+      "corrupt_images_count": 0,
+      "duplicate_hashes_within_split": 0,
+      "image_dimensions": {
+        "640x640": 82
+      },
+      "image_formats": {
+        "JPEG": 82
+      },
+      "pil_check_error": null,
+      "empty_label_examples": [
+        "3e7e40981ddd4cdb055c7ffe4c2af5d8_jpg.rf.bac50dc18195e9aeb6f3a21782a3efcb.txt",
+        "bookstore_44_08_flickr_jpg.rf.244b6f308c529933af798c4063e58601.txt",
+        "Bookstore_More_Merchandise_jpg.rf.7ab5add3e28ced74f9b316e794cc04d2.txt",
+        "Inside-merge_mov-58_jpg.rf.50147e19cb655e74c2df0047113e82b2.txt",
+        "librairie_51_jpg.rf.56b0500ae2ad3820b4286133b627e59c.txt",
+        "youtube-253_jpg.rf.5ad0a2d701e20141940508b809584856.txt",
+        "youtube-496_jpg.rf.def4e9964e9a354d0a02f4ac14334a73.txt",
+        "youtube-671_jpg.rf.7b08643d6754cabe6caf2b49a963de47.txt"
+      ]
+    }
+  },
+  "hard_errors": [],
+  "PASS": true
+}
