@@ -1,0 +1,18 @@
+# Fixed paths (original backed up at _backup/pre_fix/data.yaml)
+# Original Roboflow export used ../train/images etc., which breaks when
+# data.yaml is at the dataset root. Omit 'path:' so Ultralytics resolves
+# splits relative to this YAML's directory (a literal 'path: .' resolves
+# against the current working directory in Ultralytics 8.4.254).
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 10
+names: ['Hardhat', 'Mask', 'NO-Hardhat', 'NO-Mask', 'NO-Safety Vest', 'Person', 'Safety Cone', 'Safety Vest', 'machinery', 'vehicle']
+
+roboflow:
+  workspace: roboflow-universe-projects
+  project: construction-site-safety
+  version: 29
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/roboflow-universe-projects/construction-site-safety/dataset/29
